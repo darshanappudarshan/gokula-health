@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "com.gokulahealth.app-merged_res-60:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.gokulahealth.app-main-62:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.gokulahealth.app-merged_res-60:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.gokulahealth.app-main-62:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.gokulahealth.app-merged_res-60:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.gokulahealth.app-main-62:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.5\\com.gokulahealth.app-merged_res-60:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.5\\com.gokulahealth.app-main-62:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.5\\com.gokulahealth.app-merged_res-60:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.5\\com.gokulahealth.app-main-62:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.5\\com.gokulahealth.app-merged_res-60:\\drawable_ic_vaccine.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.5\\com.gokulahealth.app-main-62:\\drawable\\ic_vaccine.xml"
+    },
+    {
+        "merged": "com.gokulahealth.app-merged_res-60:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.gokulahealth.app-main-62:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.gokulahealth.app-merged_res-60:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.gokulahealth.app-main-62:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.gokulahealth.app-merged_res-60:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.gokulahealth.app-main-62:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.5\\com.gokulahealth.app-merged_res-60:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.5\\com.gokulahealth.app-main-62:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "com.gokulahealth.app-merged_res-60:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.gokulahealth.app-main-62:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.5\\com.gokulahealth.app-merged_res-60:\\drawable_ic_heat.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.5\\com.gokulahealth.app-main-62:\\drawable\\ic_heat.xml"
+    },
+    {
+        "merged": "com.gokulahealth.app-merged_res-60:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.gokulahealth.app-main-62:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.gokulahealth.app-merged_res-60:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.gokulahealth.app-main-62:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.5\\com.gokulahealth.app-merged_res-60:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.5\\com.gokulahealth.app-main-62:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.gokulahealth.app-merged_res-60:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.gokulahealth.app-main-62:/mipmap-hdpi/ic_launcher_round.png"
+    }
+]
